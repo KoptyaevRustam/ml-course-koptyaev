@@ -1,0 +1,21 @@
+{
+  "client": "MT_200",
+  "freq": "h",
+  "horizon": 168,
+  "seasonal_period": 24,
+  "lags": [
+    1,
+    2,
+    3,
+    24,
+    25,
+    48,
+    168
+  ],
+  "rolling_windows": [
+    24,
+    168
+  ],
+  "strategy": "recursive",
+  "best_model": "ARIMAX+Fourier"
+}

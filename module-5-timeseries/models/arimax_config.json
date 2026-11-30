@@ -1,0 +1,26 @@
+{
+  "order": [
+    2,
+    1,
+    2
+  ],
+  "seasonal_order": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "trend": "n",
+  "exog_cols": [
+    "is_weekend",
+    "sin24_1",
+    "cos24_1",
+    "sin24_2",
+    "cos24_2",
+    "sin24_3",
+    "cos24_3"
+  ],
+  "train_start": "2014-09-26 00:00:00",
+  "train_end": "2014-12-24 23:00:00",
+  "freq": "h"
+}
